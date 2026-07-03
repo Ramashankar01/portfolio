@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222 20% 12%;
+  --surface: 220 20% 98%;
+  --border: 220 14% 89%;
+  --muted: 220 9% 46%;
+  --accent: 199 89% 43%;
+}
+
+.dark {
+  --background: 222 24% 7%;
+  --foreground: 210 20% 96%;
+  --surface: 222 22% 10%;
+  --border: 217 19% 20%;
+  --muted: 217 12% 63%;
+  --accent: 199 89% 55%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.section-container {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.card-surface {
+  background-color: hsl(var(--surface));
+  border: 1px solid hsl(var(--border));
+}
+
+::selection {
+  background-color: hsl(var(--accent) / 0.25);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
